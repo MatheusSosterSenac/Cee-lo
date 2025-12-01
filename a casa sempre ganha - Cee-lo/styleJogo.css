@@ -1,0 +1,165 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #1b1b2f, #162447);
+  color: #fff;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: #1f4068;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.4);
+  width: 90%;
+  max-width: 420px;
+  text-align: center;
+  position: relative;
+}
+
+h2 { margin-bottom: 15px; }
+
+input, button {
+  width: 80%;
+  padding: 10px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 5px;
+}
+
+button {
+  background-color: #e43f5a;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover { background-color: #ff4b5c; }
+
+.logout {
+  background-color: #555;
+  width: auto;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+.logout:hover {
+  background-color: #777;
+}
+
+.top-right {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+}
+
+#dashboard, #game { display: none; }
+
+.dice-container {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.dice {
+  width: 50px;
+  height: 50px;
+  background: white;
+  color: black;
+  font-size: 25px;
+  font-weight: bold;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.scoreboard {
+  position: absolute;
+  right: -170px;
+  top: 10px;
+  background: rgba(0,0,0,0.3);
+  padding: 10px;
+  border-radius: 8px;
+  width: 150px;
+  font-size: 14px;
+  text-align: left;
+}
+
+.scoreboard h3 {
+  text-align: center;
+  border-bottom: 1px solid #fff3;
+  padding-bottom: 5px;
+}
+
+.hidden { display: none; }
+
+.stats {
+  background: rgba(0,0,0,0.2);
+  border-radius: 8px;
+  padding: 10px;
+  margin: 10px 0;
+  text-align: left;
+}
+
+.stats h3 {
+  text-align: center;
+  border-bottom: 1px solid #fff3;
+  padding-bottom: 5px;
+  margin-bottom: 8px;
+}
+
+@media (max-width: 600px) {
+  body {
+    flex-direction: column;
+    padding: 10px;
+    height: auto;
+  }
+
+  .container {
+    width: 100%;
+    max-width: 340px;
+    padding: 15px;
+  }
+
+  .scoreboard {
+    position: static;
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .dice {
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+  }
+
+  input, button {
+    width: 100%;
+    font-size: 14px;
+  }
+}
+
+.add-money {
+  background-color: #21c874;
+  width: 80%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  color: white;
+  border: none;
+  transition: 0.2s;
+}
+
+.add-money:hover {
+  background-color: #2af08a;
+  transform: scale(1.03);
+}
+

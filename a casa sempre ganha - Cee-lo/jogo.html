@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chinchirorin 🎲</title>
+  <link rel="stylesheet" href="styleJogo.css">
+</head>
+<body>
+
+  <!-- Tela de Registro/Login -->
+  <div class="container" id="auth">
+    <h2>Chinchirorin 🎲</h2>
+    <input type="text" id="username" placeholder="Usuário"><br>
+    <input type="password" id="password" placeholder="Senha"><br>
+    <button onclick="register()">Registrar</button>
+    <button onclick="login()">Login</button>
+    <p id="authMsg"></p>
+  </div>
+
+  <!-- Dashboard -->
+<div class="container" id="dashboard">
+  <h2>Bem-vindo, <span id="userDisplay"></span>!</h2>
+  <p>Moedas: 💰 <span id="coins">50</span></p>
+
+  <div class="stats">
+    <h3>Estatísticas</h3>
+    <p>🏆 Vitórias: <span id="wins">0</span></p>
+    <p>💀 Derrotas: <span id="losses">0</span></p>
+    <p>💰 Lucro total: <span id="profit">0</span></p>
+    <button class="add-money" onclick="addFunds()">💵 Adicionar +50 moedas</button>
+  </div>
+
+  <button onclick="startGame()">🎲 Jogar</button>
+  <button class="logout" onclick="logout()">🚪 Deslogar</button>
+</div>
+
+  <!-- Jogo -->
+  <div class="container" id="game">
+    <button class="logout top-right" onclick="logout()">🚪</button>
+    <h2>Rodada <span id="round">1</span> de 3</h2>
+    <p>Moedas: 💰 <span id="gameCoins">50</span></p>
+    <input type="number" id="bet" placeholder="Aposta (mínimo 10)" min="10">
+    <button onclick="confirmBet()">Confirmar Aposta</button>
+    <button id="rollBtn" onclick="rollDice()" disabled>Rolar Dados</button>
+
+    <!-- Dados do Jogador -->
+    <div class="dice-container">
+      <div class="dice" id="d1">?</div>
+      <div class="dice" id="d2">?</div>
+      <div class="dice" id="d3">?</div>
+    </div>
+    <p>🧑 Você: <span id="playerResult">-</span></p>
+
+    <!-- Dados da Casa -->
+    <div class="dice-container">
+      <div class="dice" id="hd1">?</div>
+      <div class="dice" id="hd2">?</div>
+      <div class="dice" id="hd3">?</div>
+    </div>
+    <p>🏠 Casa: <span id="houseResult">-</span></p>
+
+    <p id="roundResult"></p>
+    <p id="finalResult" class="hidden"></p>
+
+    <!-- Placar lateral -->
+    <div class="scoreboard" id="scoreboard">
+      <h3>Placar</h3>
+      <div id="scoreRounds">
+        Rodada 1: - <br>
+        Rodada 2: - <br>
+        Rodada 3: - <br>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
